@@ -1,7 +1,15 @@
-const Home = () => {
-  return (
-    <>Home</>
-  )
-}
+import Bestsellers from "@/components/sections/bestseller";
+import Hero from "@/components/sections/hero";
+import HomeGallery from "@/components/sections/home-gallery";
 
-export default Home
+const Home = () => {
+	return (
+		<>
+			<Hero />
+			<HomeGallery />
+			<Bestsellers />
+		</>
+	);
+};
+
+export default Home;

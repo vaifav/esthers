@@ -29,7 +29,7 @@ export function ContactFormSuccess({ onReset }: ContactFormSuccessProps) {
 			<button
 				type="button"
 				onClick={onReset}
-				className="mt-8 inline-flex items-center gap-3 bg-ink px-7 py-4 text-xs font-semibold uppercase tracking-[0.15em] text-canvas transition-colors hover:bg-accent">
+				className="mt-8 inline-flex rounded-full items-center gap-3 bg-ink px-7 py-4 text-xs font-semibold uppercase tracking-[0.15em] text-canvas transition-colors hover:bg-accent">
 				Send another message
 				<ArrowRight size={15} />
 			</button>
